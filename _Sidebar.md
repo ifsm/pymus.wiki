@@ -1,5 +1,5 @@
-[Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing) <br>
 Basics <br>
+[Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing) <br>
 Ethnomusicology <br>
 Machine Learning <br>
 Music Psychology
