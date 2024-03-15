@@ -1,4 +1,4 @@
 Acoustics / DSP <br>
-Ethnomusicology
-Machine Learning
+Ethnomusicology <br>
+Machine Learning <br>
 Music Psychology
