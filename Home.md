@@ -7,7 +7,7 @@ The code provided is organized in folders named after the dedicated research are
 * Teaching
 * Material
 * Basics
-* Acoustics / Signal Processing
+* [Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing)
 * Ethnomusicology
 * Machine Learning
 * Music Psychology
