@@ -1,4 +1,4 @@
-Acoustics / Signal Processing <br>
+[Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing) <br>
 Basics <br>
 Ethnomusicology <br>
 Machine Learning <br>
