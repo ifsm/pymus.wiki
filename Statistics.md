@@ -4,8 +4,8 @@ The contents of this wiki are
 
 ## Basic Statistics: Overview
 
-# Basic Statistics: Explanation
+## Basic Statistics: Explanation
 
-# Statistic Tool for your dataset
+## Statistic Tool for your dataset
 
  
