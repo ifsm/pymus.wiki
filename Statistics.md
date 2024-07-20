@@ -6,6 +6,6 @@ The contents of this wiki are
 
 ## Basic Statistics: Explanation
 
-## Statistic Tool for your Dataset
+## Statistic tool for your dataset
 
  
