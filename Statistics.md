@@ -12,7 +12,7 @@ This code provides more information and explanations, it contains formulas, area
 You can insert your own csv file here and you'll get an output text that analyses and interprets your dataset.
 
 * ### [Sample Data Set](https://github.com/ifsm/pymus/blob/10-statistics/Codebase/data-and-machine-learning/Basic%20Statistics/sample-statistics.csv)
-I used this sample data for the statistic tool I made, you can also use it to try and experiment with the different statistic functions python offers.
+I used this sample data for the statistic tool I made. It's the age column of the employee sample data I found [here](https://www.thespreadsheetguru.com/sample-data/). You can use it to try and experiment with the different statistic functions python offers.
 
 * ### Helpful Sources
 Here you can find websites that provide useful input and even more possibilities on how to use the tools that are discussed in this wiki.
