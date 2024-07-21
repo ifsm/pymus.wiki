@@ -1,6 +1,6 @@
 This wiki page will provide code and useful tools as well as sources for working with datasets in Python. Python offers lots of possibilities for basic statistic calculations and data analysis.
 
-The contents of this wiki are
+The contents of this wiki are:
 
 * ### [Basic Statistics: Overview](https://github.com/ifsm/pymus/blob/10-statistics/Codebase/data-and-machine-learning/Basic%20Statistics/overview-statistics.ipynb)
 You can use this code as an overview of all the statistic tools and calculations that are discussed in this wiki. It's also helpful if you just need the command for a single action like calculating a mean.
