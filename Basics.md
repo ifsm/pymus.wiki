@@ -4,4 +4,4 @@ These Codes will give you an overview of the most used commands and an explanati
 * ### [Audiofiles](https://github.com/ifsm/pymus/blob/lists%2Carrays%2Caudiofiles/audiofiles-wiki.ipynb) <br>
 * ### [CSV-Files](https://github.com/ifsm/pymus/blob/main/00-learning-fundamentals/04-csv-files.ipynb)
 <br> <br>
-* ### Helpful sources
+* ### [Helpful sources](https://github.com/ifsm/pymus/blob/lists%2Carrays%2Caudiofiles/sources-wiki.ipynb)
