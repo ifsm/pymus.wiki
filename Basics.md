@@ -2,4 +2,4 @@ These Codes will give you an overview of the most used commands and an explanati
 * ### Lists <br>
 * ### Arrays <br>
 * ### Audiofiles <br>
-* ### CSV files (https://github.com/ifsm/pymus/blob/main/00-learning-fundamentals/04-csv-files.ipynb)
+* ### [CSV files] (https://github.com/ifsm/pymus/blob/main/00-learning-fundamentals/04-csv-files.ipynb)
