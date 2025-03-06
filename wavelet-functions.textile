@@ -26,6 +26,7 @@ For furhter explanation and demonstration of pywt see [6].
 
 
 
+
 basics_about_wavelets 
 
     This module provides an overview of the different types of continuous wavelet functions, as further explained in "Explanation Wavelet Functions."
