@@ -8,7 +8,8 @@ To perform a wavelet transformation you start with a time series, let's call it 
 For the different types of wavelet functions, which are available for this code, see "basics_about_wavelets".
 "Wavelet transformation" means the conxolution of the time series with the wavelet function. 
 
-A code exploring the mathematisch of wavelet functions can be found here: https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
+A description of the mathematics of wavelet functions can be found here: https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
+
 A code to learn about basics about wavelets can be found here: https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/basics_about_wavelets.ipynb
 
 
