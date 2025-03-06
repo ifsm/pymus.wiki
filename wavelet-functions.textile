@@ -1,4 +1,4 @@
---- Why do we need wavelet transformations?---
+Why do we need wavelet transformations?
 Wavelet functions are used to analyze audio signals. 
 As opposed to the Fourier transformation, which is only able to persave information about the frequency and not the time component, the Wavelet fransformation can capture both frequency and time information of the audio signal.
 This is possible because it is a complex transformation, wich means you have two independent degrees of freedom to save both types of information, one in the real and the other in the imaginary part of a complex number. ([2], P.61 ff.)
@@ -18,7 +18,7 @@ A code to learn about basics about wavelets can be found here: "basics about wav
 
 
 
-––– How to –––
+How to:
 Step by Step guide through the Code for Wavelet transformation
 [For a mathematical explanation of wavelet functions see "Explanation Wavelet Functions".]
 For furhter explanation and demonstration of pywt see [6].
