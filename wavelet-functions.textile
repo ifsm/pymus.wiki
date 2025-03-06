@@ -8,10 +8,10 @@ To perform a wavelet transformation you start with a time series, let's call it 
 For the different types of wavelet functions, which are available for this code, see "basics_about_wavelets".
 "Wavelet transformation" means the conxolution of the time series with the wavelet function. 
 
-A description of the mathematics of wavelet functions can be found here: https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
+A description of the mathematics of wavelet functions can be found here:
+"link:":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
 
-A code to learn about basics about wavelets can be found here: https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/basics_about_wavelets.ipynb
-
+A code to learn about basics about wavelets can be found here: "link:":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/basics_about_wavelets.ipynb
 
 
 
@@ -26,7 +26,7 @@ For furhter explanation and demonstration of pywt see [6].
 
 
 
--- basics_about_wavelets --
+basics_about_wavelets 
 
     This module provides an overview of the different types of continuous wavelet functions, as further explained in "Explanation Wavelet Functions."
     The code does not need to be modified.
@@ -50,7 +50,7 @@ For furhter explanation and demonstration of pywt see [6].
 
 
 
--- audio_code --
+audio_code
 
 Import Necessary Modules:
     First, import all the necessary modules.
@@ -90,7 +90,7 @@ Import/Load an Audio Signal:
 
 
 
--- wavelet_trafo --
+ wavelet_trafo 
 To use this notebook, make sure to run the "audio_code" notebook first.
 
 
