@@ -29,19 +29,19 @@ For furhter explanation and demonstration of pywt see [6].
 
 basics_about_wavelets 
 
-    This module provides an overview of the different types of continuous wavelet functions, as further explained in "Explanation Wavelet Functions."
-    The code does not need to be modified.
+This module provides an overview of the different types of continuous wavelet functions, as further explained in "Explanation Wavelet Functions."
+The code does not need to be modified.
 
-    First, import matplotlib.pyplot as the module for plotting, and pywt, which is an open-source wavelet transform module.
-    Next, generate and plot all available continuous wavelet functions. The list wavlist stores all possible types.
+First, import matplotlib.pyplot as the module for plotting, and pywt, which is an open-source wavelet transform module.
+Next, generate and plot all available continuous wavelet functions. The list wavlist stores all possible types.
 
-    The following part of the code generates a plot for each type.
-    First, the number of columns and rows is defined, and the grid for the plot is generated. Next, the code iterates over the axes and the wavelet list simultaneously.
-    After that, the wavelet functions, labeled Psi, and their x-coordinates are generated using the command pywt.ContinuousWavelet(wavelet).
-    Finally, the legend, title, and layout are generated and adjusted.
-    plt.show() then displays the plot.
+The following part of the code generates a plot for each type.
+First, the number of columns and rows is defined, and the grid for the plot is generated. Next, the code iterates over the axes and the wavelet list simultaneously.
+After that, the wavelet functions, labeled Psi, and their x-coordinates are generated using the command pywt.ContinuousWavelet(wavelet).
+Finally , the legend, title, and layout are generated and adjusted.
+plt.show() then displays the plot.
 
-    The code does not need to be modified; it is mainly included to provide an overview of all available wavelet functions.
+The code does not need to be modified; it is mainly included to provide an overview of all available wavelet functions.
 
 
 
