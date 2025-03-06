@@ -9,9 +9,9 @@ For the different types of wavelet functions, which are available for this code,
 "Wavelet transformation" means the conxolution of the time series with the wavelet function. 
 
 A description of the mathematics of wavelet functions can be found here:
-"link:":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
+"mathematical explanation ":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/mathematical_explanation.ipynb
 
-A code to learn about basics about wavelets can be found here: "link:":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/basics_about_wavelets.ipynb
+A code to learn about basics about wavelets can be found here: "basics about wavelets":https://github.com/ifsm/pymus/blob/wavelet-functions/wavelet_function/Explanation/basics_about_wavelets.ipynb
 
 
 
