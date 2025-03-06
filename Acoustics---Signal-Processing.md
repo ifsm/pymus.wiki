@@ -2,3 +2,5 @@ Acousticians can use python to create, manipulate and analyze sound. So far, we 
 * 
 
 [Additive synthesis, substractive synthesis and frequency modulation](https://github.com/ifsm/pymus/blob/18-additive-synthesis-substractive-synthesis-fm-synthesis/Codebase/acoustics-and-audio/addit%2C%20fm%2C%20sub%2C%20sub_adv/documentation.ipynb)
+
+[Wavelet Functions](https://github.com/ifsm/pymus/wiki/Wavelet-Functions-in-Python)
