@@ -8,7 +8,7 @@ The code provided is organized in folders named after the dedicated research are
 * Material
 * [Basics](https://github.com/ifsm/pymus/wiki/Basics)
 * [Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing)
-* Ethnomusicology
+* [Ethnomusicology](https://github.com/ifsm/pymus/wiki/Ethnomusicology)
 * Machine Learning
 * [Music Psychology / Statistics](https://github.com/ifsm/pymus/wiki/Statistics)
 
