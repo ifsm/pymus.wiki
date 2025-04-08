@@ -6,3 +6,5 @@ Acousticians can use python to create, manipulate and analyze sound. So far, we 
 [Phaser, Flanger and Chorus](https://github.com/ifsm/pymus/wiki/Phaser,-Flanger-&-Chorus)
 
 [Wavelet Functions](https://github.com/ifsm/pymus/wiki/Wavelet-Functions-in-Python)
+
+[Auditory Peripheral Module](https://github.com/ifsm/pymus/wiki/IPEM-Toolbox'-auditory-peripheral-module#a-python-implementation-of-the-ipem-toolbox-auditory-peripheral-module)
