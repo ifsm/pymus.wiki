@@ -56,7 +56,7 @@ Development of this implementation benefited from AI support in various stages, 
 
 ## References
 
-    Van Immerseel, L. M., & Martens, J.-P. (1992). Pitch and voiced/unvoiced determination with an auditory model. Journal of the Acoustical Society of America, 91(6), 3511–3526.
+    Van Immerseel, L. M., & Martens, J.-P. (1992). Pitch and voiced/unvoiced determination with an auditory model. Journal of the Acoustical Society of America, 91(6), 3511–3526: https://pubs.aip.org/asa/jasa/article-abstract/91/6/3511/968379/Pitch-and-voiced-unvoiced-determination-with-an
 
 IPEM Toolbox Manual: https://github.com/IPEM/IPEMToolbox
 
