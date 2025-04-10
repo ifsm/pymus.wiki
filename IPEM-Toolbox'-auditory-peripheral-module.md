@@ -56,8 +56,8 @@ Development of this implementation benefited from AI support in various stages, 
 
 ## References
 
-Van Immerseel, L. M., & Martens, J.-P. (1992). Pitch and voiced/unvoiced determination with an auditory model. Journal of the Acoustical Society of America, 91(6), 3511–3526: https://pubs.aip.org/asa/jasa/article-abstract/91/6/3511/968379/Pitch-and-voiced-unvoiced-determination-with-an
+Van Immerseel, L. M., & Martens, J.-P. (1992). Pitch and voiced/unvoiced determination with an auditory model. Journal of the Acoustical Society of America, 91(6), 3511–3526, available at: https://pubs.aip.org/asa/jasa/article-abstract/91/6/3511/968379/Pitch-and-voiced-unvoiced-determination-with-an
 
-IPEM Toolbox Manual: https://github.com/IPEM/IPEMToolbox
+IPEM Toolbox Manual Retrieved April 10, 2025, from https://github.com/IPEM/IPEMToolbox
 
-SciPy User Guide: https://docs.scipy.org/doc/scipy/tutorial/index.html
+SciPy User Guide Retrieved April 10, 2025, from https://docs.scipy.org/doc/scipy/tutorial/index.html
