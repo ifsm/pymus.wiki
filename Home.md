@@ -9,7 +9,7 @@ The code provided is organized in folders named after the dedicated research are
 * [Basics](https://github.com/ifsm/pymus/wiki/Basics)
 * [Acoustics / Signal Processing](https://github.com/ifsm/pymus/wiki/Acoustics---Signal-Processing)
 * [Ethnomusicology](https://github.com/ifsm/pymus/wiki/Ethnomusicology)
-* Machine Learning
+* [Machine Learning (Classification)](https://github.com/ifsm/pymus/wiki/Machine-Learning-(Classification))
 * [Music Psychology / Statistics](https://github.com/ifsm/pymus/wiki/Statistics)
 
 Folders contain subfolders. Each subfolder contains the code provided by one of the students.
